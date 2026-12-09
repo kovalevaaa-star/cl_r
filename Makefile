@@ -39,7 +39,7 @@ LOCALES =
 SOURCES = \
 	__init__.py \
 	clip_reproject.py clip_reproject_dialog.py \
-	processor.py validators.py error_handling.py
+	processor.py error_handling.py
 
 PLUGINNAME = clip_reproject
 

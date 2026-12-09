@@ -8,17 +8,3 @@ select = ["E", "F", "W", "I", "B"]
 
 [tool.ruff.format]
 quote-style = "double"
-
-[tool.pytest.ini_options]
-testpaths = ["tests"]
-
-[tool.coverage.run]
-source = ["."]
-omit = [
-    "*/__init__.py",
-    "*/help/*",
-    "*/resources.py",
-    "*/scripts/*",
-    "*/test/*",
-    "*/tests/*",
-]
