@@ -1,0 +1,19 @@
+[general]
+name=Clip & Reproject OSM
+qgisMinimumVersion=3.28
+description=Обрезка слоёв OSM по административной границе и перепроецирование в ГСК-2011
+about=Плагин обрезает векторные слои OpenStreetMap по полигону административной границы,
+    выбранному по атрибуту, и перепроецирует результат в заданную систему координат.
+version=1.0.0
+author=KalmikovStepan
+email=kalmykovstepan4@gmail.com
+tracker=https://github.com/NickiCat/clip_reproject/issues
+repository=https://github.com/NickiCat/clip_reproject
+homepage=https://github.com/NickiCat/clip_reproject#readme
+tags=osm,clip,reproject,gsk-2011,geofabrik
+category=Vector
+icon=icon.png
+hasProcessingProvider=no
+experimental=False
+deprecated=False
+server=False
